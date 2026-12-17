@@ -7,7 +7,7 @@ small car inventory from `data/inventory.json`. A `gulp` build packages the app 
 which is what the `Dockerfile` is built from in the CI/CD portion of the lab.
 
 ## Run it
-
+?
 ```bash
 npm install
 node app.js
